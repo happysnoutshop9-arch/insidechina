@@ -1,0 +1,26 @@
+---
+export interface Props {
+  title: string;
+  description: string;
+  tag: string;
+  slug: string;
+  readTime: string;
+  emoji: string;
+  bg: string;
+}
+const { title, description, tag, slug, readTime, emoji, bg } = Astro.props;
+---
+<a href={`/guides/${slug}`} class="card" style="display:block">
+  <div class="card-img" style={`background: ${bg}`}>
+    <span>{emoji}</span>
+  </div>
+  <div class="card-body">
+    <div class="card-tag">{tag}</div>
+    <div class="card-title">{title}</div>
+    <div class="card-desc">{description}</div>
+    <div class="card-meta">
+      <span>{readTime} read</span>
+      <span class="card-read">Read More →</span>
+    </div>
+  </div>
+</a>

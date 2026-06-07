@@ -1,0 +1,83 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ArticleCard from '../components/ArticleCard.astro';
+
+const guides = [
+  {
+    title: "Best VPNs for China 2025 (That Actually Work)",
+    description: "Most VPNs are blocked in China. These 5 still work. Tested from inside the country in 2025.",
+    tag: "VPN",
+    slug: "best-vpn-china-2025",
+    readTime: "8 min",
+    emoji: "🔒",
+    bg: "linear-gradient(135deg, #1a1a2e 0%, #16213e 100%)",
+  },
+  {
+    title: "How to Set Up Alipay as a Foreigner (2025)",
+    description: "You don't need a Chinese bank account anymore. Here's the step-by-step guide for tourists.",
+    tag: "Payment",
+    slug: "how-to-set-up-alipay-foreigner",
+    readTime: "6 min",
+    emoji: "💳",
+    bg: "linear-gradient(135deg, #0f4c75 0%, #1b6ca8 100%)",
+  },
+  {
+    title: "Best eSIM for China Travel (Tested 2025)",
+    description: "Which eSIM actually works in China? We tested Airalo, Holafly, and 3 others so you don't have to.",
+    tag: "eSIM",
+    slug: "best-esim-china-travel",
+    readTime: "5 min",
+    emoji: "📱",
+    bg: "linear-gradient(135deg, #1a472a 0%, #2d6a4f 100%)",
+  },
+  {
+    title: "China Travel Checklist for Europeans",
+    description: "The complete pre-departure list. VPN, eSIM, cash, apps — everything to sort before you fly.",
+    tag: "Planning",
+    slug: "china-travel-checklist-europeans",
+    readTime: "7 min",
+    emoji: "✈️",
+    bg: "linear-gradient(135deg, #7b2d00 0%, #c1440e 100%)",
+  },
+  {
+    title: "144-Hour Visa-Free China Guide",
+    description: "You can visit China for 6 days without a visa. Here's exactly how it works and which cities qualify.",
+    tag: "Visa",
+    slug: "144-hour-visa-free-china-guide",
+    readTime: "9 min",
+    emoji: "🛂",
+    bg: "linear-gradient(135deg, #4a0e8f 0%, #7b2fbe 100%)",
+  },
+  {
+    title: "Google Maps vs Apple Maps in China",
+    description: "Spoiler: neither works great. Here's what we actually use to get around — and how to set it up.",
+    tag: "Navigation",
+    slug: "google-maps-vs-apple-maps-china",
+    readTime: "4 min",
+    emoji: "🗺️",
+    bg: "linear-gradient(135deg, #1a3a4a 0%, #0d5c6b 100%)",
+  },
+];
+---
+<Layout title="Insider Travel Guide for China">
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-inner">
+        <span class="hero-tag">🇨🇳 Local Perspective</span>
+        <h1>The Honest Guide to<br />Traveling China</h1>
+        <p>VPN, Alipay, eSIM, visas — real tips from locals, not travel bloggers guessing from abroad.</p>
+        <a href="/guides/china-travel-checklist-europeans" class="hero-btn">Start Here: Full Checklist →</a>
+      </div>
+    </section>
+
+    <!-- Guides Grid -->
+    <section class="section">
+      <h2 class="section-title">Latest Guides</h2>
+      <p class="section-sub">Updated for 2025 — everything you need before and during your trip</p>
+      <div class="grid">
+        {guides.map(guide => <ArticleCard {...guide} />)}
+      </div>
+    </section>
+  </main>
+</Layout>

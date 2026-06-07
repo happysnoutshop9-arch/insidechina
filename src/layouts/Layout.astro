@@ -1,0 +1,50 @@
+---
+export interface Props {
+  title: string;
+  description?: string;
+}
+const { title, description = "Your insider guide to China travel. Real tips on VPN, Alipay, eSIM, visas, and more — from locals who know." } = Astro.props;
+const GA_ID = "G-VD2W0Q058Y";
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content={description} />
+  <title>{title} | Inside China</title>
+  <link rel="canonical" href={Astro.url.href} />
+
+  <!-- Google Analytics -->
+  <script async src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}></script>
+  <script define:vars={{ GA_ID }}>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){ dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', GA_ID);
+  </script>
+
+  <link rel="stylesheet" href="/styles/global.css" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">Inside <span>China</span></a>
+      <div class="nav-links">
+        <a href="/guides/best-vpn-china-2025">VPN Guide</a>
+        <a href="/guides/how-to-set-up-alipay-foreigner">Payment</a>
+        <a href="/guides/best-esim-china-travel">eSIM</a>
+        <a href="/about">About</a>
+      </div>
+    </div>
+  </nav>
+
+  <slot />
+
+  <footer class="footer">
+    <p>© 2025 Inside China · <a href="/about">About</a> · <a href="mailto:hello@insidechina.co">Contact</a></p>
+    <p style="margin-top:0.4rem">Some links are affiliate links. We only recommend what we actually use.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,36 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+export async function getStaticPaths() {
+  const articles = await Astro.glob('../../content/guides/*.md');
+  return articles.map(article => ({
+    params: { slug: article.frontmatter.slug },
+    props: { article },
+  }));
+}
+
+const { article } = Astro.props;
+const { Content } = article;
+const fm = article.frontmatter;
+---
+<Layout title={fm.title} description={fm.description}>
+  <main>
+    <div class="article-hero" style={`background: ${fm.heroBg}`}>
+      <span style="font-size:4rem">{fm.emoji}</span>
+    </div>
+
+    <div class="article-header">
+      <div class="card-tag">{fm.tag}</div>
+      <h1>{fm.title}</h1>
+      <div class="article-meta-bar">
+        <span>📅 {fm.date}</span>
+        <span>⏱ {fm.readTime} read</span>
+        <span>✍️ {fm.author}</span>
+      </div>
+    </div>
+
+    <div class="article-body">
+      <Content />
+    </div>
+  </main>
+</Layout>
