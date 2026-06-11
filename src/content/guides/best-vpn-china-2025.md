@@ -1,9 +1,9 @@
 ---
-title: "Best VPNs for China 2025 (That Actually Work)"
+title: "Best VPNs for China 2026 (That Actually Work)"
 slug: "best-vpn-china-2025"
-description: "Most VPNs are blocked in China. These 5 still work in 2025. Tested from inside the country."
+description: "Most VPNs are blocked in China. These 5 still work in 2026. Tested from inside the country."
 tag: "VPN"
-date: "June 2025"
+date: "June 2026"
 readTime: "8 min"
 author: "Inside China"
 emoji: "🔒"
@@ -20,7 +20,18 @@ I live in China and test VPNs regularly. Here's what actually works in 2025.
 
 ## The Short Answer
 
-If you just want to know the winner: **ExpressVPN** is the most reliable VPN for China in 2025. It costs more, but it works when others don't.
+If you just want to know the winner: **ExpressVPN** is the most reliable VPN for China in 2026. It costs more, but it works when others don't.
+
+<div class="affiliate-cta">
+  <div class="affiliate-cta-inner">
+    <div>
+      <strong>ExpressVPN — Most Reliable for China</strong>
+      <p>30-day money-back guarantee · Works on 8 devices · ~$8.32/month</p>
+    </div>
+    <a href="https://www.expressvpn.com/refer-a-friend/EXPRESSVPN_REF_CODE" target="_blank" rel="noopener" class="affiliate-btn">Get ExpressVPN →</a>
+  </div>
+  <p class="affiliate-disclosure">Affiliate link — we earn a small commission at no cost to you.</p>
+</div>
 
 ## The 5 Best VPNs for China (2025)
 
@@ -35,7 +46,7 @@ If you just want to know the winner: **ExpressVPN** is the most reliable VPN for
 
 **Price:** ~$8.32/month (annual plan)
 
-[Get ExpressVPN →](https://www.expressvpn.com) *(affiliate link — we earn a small commission at no cost to you)*
+[Get ExpressVPN →](https://www.expressvpn.com/refer-a-friend/EXPRESSVPN_REF_CODE) *(affiliate link — we earn a small commission at no cost to you)*
 
 ---
 
@@ -63,6 +74,8 @@ NordVPN is the best budget option. It doesn't work as consistently as ExpressVPN
 
 **Price:** ~$3.99/month (2-year plan)
 
+[Get NordVPN →](https://go.nordvpn.net/aff_c?offer_id=15&aff_id=NORDVPN_AFF_ID) *(affiliate link)*
+
 ---
 
 ### 4. Surfshark — Best for Groups
@@ -70,6 +83,8 @@ NordVPN is the best budget option. It doesn't work as consistently as ExpressVPN
 If you're traveling with family or friends, Surfshark offers **unlimited simultaneous connections** on one subscription. Good value for groups.
 
 **Price:** ~$2.49/month (2-year plan)
+
+[Get Surfshark →](https://surfshark.club/friend/SURFSHARK_REF_CODE) *(affiliate link)*
 
 ---
 

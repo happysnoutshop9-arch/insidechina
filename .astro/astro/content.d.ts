@@ -141,9 +141,44 @@ declare module 'astro:content' {
 
 	type ContentEntryMap = {
 		"guides": {
+"144-hour-visa-free-china-guide.md": {
+	id: "144-hour-visa-free-china-guide.md";
+  slug: "144-hour-visa-free-china-guide";
+  body: string;
+  collection: "guides";
+  data: any
+} & { render(): Render[".md"] };
+"best-esim-china-travel.md": {
+	id: "best-esim-china-travel.md";
+  slug: "best-esim-china-travel";
+  body: string;
+  collection: "guides";
+  data: any
+} & { render(): Render[".md"] };
 "best-vpn-china-2025.md": {
 	id: "best-vpn-china-2025.md";
   slug: "best-vpn-china-2025";
+  body: string;
+  collection: "guides";
+  data: any
+} & { render(): Render[".md"] };
+"china-travel-checklist-europeans.md": {
+	id: "china-travel-checklist-europeans.md";
+  slug: "china-travel-checklist-europeans";
+  body: string;
+  collection: "guides";
+  data: any
+} & { render(): Render[".md"] };
+"google-maps-vs-apple-maps-china.md": {
+	id: "google-maps-vs-apple-maps-china.md";
+  slug: "google-maps-vs-apple-maps-china";
+  body: string;
+  collection: "guides";
+  data: any
+} & { render(): Render[".md"] };
+"how-to-set-up-alipay-foreigner.md": {
+	id: "how-to-set-up-alipay-foreigner.md";
+  slug: "how-to-set-up-alipay-foreigner";
   body: string;
   collection: "guides";
   data: any
